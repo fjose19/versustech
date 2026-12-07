@@ -1,0 +1,5 @@
+.riscado{
+    text-decoration-line:  line-through;
+    text-decoration-color: red;
+    text-decoration-thickness: 1.5px; /* Ajuste este valor conforme necessário */
+}

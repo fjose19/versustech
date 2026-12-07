@@ -1,0 +1,137 @@
+    /*Media queries*/
+  
+   
+    @media (max-width: 541px) {
+   
+        body {
+            background-color: #f8f9fa; /* cor padrão do corpo */
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        .tab_menu {
+
+            width: 380px;
+            
+
+            background-repeat: no-repeat;
+            background-image: url("https://versustech.com.br/public/img/menu.png"); 
+            background-size: contain;
+            background-position: center;
+
+            font-family: sans-serif;
+            color: dodgerblue;
+
+            font-size: 12px;
+            font-style: normal;
+           
+
+        }
+
+        .celula_tab_menu {
+            text-align: center;
+        }
+
+        .efeito_btn {
+            transition: all .5s;
+            border: 10px solid transparent;
+
+            width:60px; height:65%;
+            margin-top:-25%
+        }
+
+        .efeito_btn:hover {
+            border: 10px solid #136497;
+            border-radius: 50%;
+        }
+
+        .btn-acessos{
+            width: 95%;
+            margin-left: 2%;
+            margin-top: 2%;
+        }
+
+        .btn-menu{
+            text-align: center; 
+            width:120px;
+            margin-left: 2%;
+            margin-top: 1%;
+        }
+
+        .formulario{
+            margin-top: 250px;
+        }
+
+        
+
+    }
+
+    @media (min-width: 860px) {
+      
+        body {
+            background-color: #f8f9fa; /* cor padrão do corpo */
+            margin: 0;
+            padding: 0;
+        }
+
+
+
+
+        .tab_menu {
+          
+          
+            width: 550px;
+            height: 230px;
+
+            background-repeat: no-repeat;
+            background-image: url("https://versustech.com.br/public/img/menu.png"); 
+            background-size: contain;
+            background-position: center;
+
+            
+            font-family: sans-serif;
+            color: dodgerblue;
+            font-size: 12px;
+            font-style: normal;
+
+           
+        }
+        .celula_tab_menu {
+
+            width: 130px;
+            text-align: center;
+        }
+
+        .efeito_btn {
+            transition: all .5s;
+            border: 10px solid transparent;
+            width:80%; 
+            height:65%
+        }
+
+        .efeito_btn:hover {
+            border: 10px solid #136497;
+            border-radius: 50%;
+        }
+
+        .btn-menu{
+            height: 150px; 
+            width: 180px; 
+            text-align: center; 
+            margin-top: 2%;
+            margin-left: 2%
+        }
+
+
+
+        .menu-ccx{
+            font-size: small;
+            text-align:center
+        }
+
+        .formulario{
+            margin-top: 28%;
+        }
+
+    }

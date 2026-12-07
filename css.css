@@ -1,0 +1,218 @@
+.a {
+
+    font-family: "Comic Sans MS";
+    font-size: 15px;
+    font-style: normal;
+    color: white;
+    text-decoration: none;
+
+
+}
+
+.a:link, a:visited{
+
+    text-decoration: none;
+
+}
+
+.a:hover {
+
+    font-family: "Comic Sans MS";
+    font-size: 15px;
+    color: black;
+    text-decoration: none;
+
+}
+
+body{
+
+    margin: 0px;
+    padding: 0px;
+    background-position: top;
+	background-repeat: no-repeat;
+	background-size: 100%;
+	background-image: url("img/index/fundo_cabecalho.fw.png");
+    
+}
+
+.bloco_tabela_botoes_index {
+	border:1;
+	border-style:default;
+	width:100%;
+	margin-top:5%;
+	background-color:#01a8dd;
+
+	
+}
+
+.bloco_menu {
+
+    float: left;
+    width: 100%;
+    height: 30px;
+    margin-top: 1%;
+    margin-left: 0%;
+
+    margin-bottom: 3%;
+       
+
+}
+
+.bloco {
+
+    float: left;
+    width: 96%;
+    height: 250px;
+    margin-top: 15%;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 3%;
+    background-repeat: no-repeat;
+    background-image: url("img/index/logo_versus300x150.fw.png");
+    background-size: 100%;
+
+
+}
+
+.bloco_conteudo {
+
+    float: left;
+    width: 96%;
+    height: 500px;
+    margin-top: 0%;
+    margin-left: 15%;
+    margin-right: 1%;
+    margin-bottom: 0%;
+    border: solid 1px black;
+
+}
+
+.bloco_rodape {
+
+    float: left;
+    width: 96%;
+    height: 70px;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 3%;
+    background-color: darkcyan;
+
+
+}
+
+.bloco_rodape_index {
+
+    float: left;
+    width: 100%;
+    height: 50px;
+    margin-left: 0%;
+    margin-right: 0%;
+    margin-bottom: 0%;
+    background-color: darkcyan;
+
+
+}
+
+
+.bloco_logo {
+
+    float: left;
+    width: 50%;
+    height: 100px;
+    margin-top: 1%;
+    margin-left: 1%;
+    margin-right: 1%;
+    margin-bottom: 3%;
+    border-color: black;
+
+
+}
+
+.container {
+    width: 100%;
+}
+
+.externa {
+    position: relative;
+    width:100%;
+    height:100px;
+    background-image: url("img/index/barra_titulo.fw.png");
+}
+.interna {
+    left:57%;
+    top:50%;
+    margin-left:-100px; /* Metade do valor da Largura */
+    margin-top:-50px; /* Metade da valor da Altura */
+    position:absolute;
+    width:50%; /* Valor da Largura */
+    height:20%; /* Valor da Altura */
+    background:#507701;
+    color:#fff;
+}
+
+@media only screen and (min-width: 796px) {
+    .bloco {
+
+        float: left;
+        width: 35%;
+        height: 250px;
+        margin-left: 10%;
+        margin-right: 1%;
+        margin-bottom: 3%;
+
+
+    }
+
+    .bloco_conteudo {
+
+        float: left;
+        width: 45%;
+        height: 450px;
+        margin-top: 5%;
+        margin-left: 2%;
+        margin-right: 1%;
+        margin-bottom: 1%;
+        border: none;
+
+    }
+
+
+    .bloco_rodape_index {
+
+        float: left;
+        width: 100%;
+        height: 50px;
+        margin-left: 0%;
+        margin-right: 0%;
+        margin-bottom: 0%;
+        background-color: transparent;
+        text-align: center;
+
+
+    }
+
+
+    .bloco_rodape {
+
+        float: left;
+        width: 49%;
+        height: 70px;
+        margin-left: 1%;
+        margin-right: 0%;
+        margin-bottom: 1%;
+        background-color: darkcyan;
+
+
+    }
+
+.bloco_menu {
+
+    float: left;
+    width: 100%;
+    height: 30px;
+    margin-top: 1%;
+    margin-left: 0%;
+
+    margin-bottom: 3%;
+
+}	

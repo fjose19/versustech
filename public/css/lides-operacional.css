@@ -1,0 +1,78 @@
+/* Fundos de Container Premium e Degradês Suaves */
+    .bg-main-wrapper {
+        background-color: #f8fafc; /* Um cinza-azulado extremamente limpo para o fundo da página */
+    }
+    
+    .bg-gradient-primary-soft {
+        background: linear-gradient(135deg, rgba(78, 115, 223, 0.08) 0%, rgba(120, 150, 240, 0.03) 100%);
+    }
+    
+    .bg-section-gray {
+        background-color: #f1f5f9; /* Tom sutil para agrupar visualmente as seções de formulário */
+        border: 1px solid #e2e8f0;
+    }
+
+    /* Ajustes das Etiquetas Flutuantes (Floating Labels) */
+    .form-floating > .form-control:focus ~ label,
+    .form-floating > .form-control:not(:placeholder-shown) ~ label {
+        color: #4e73df;
+        opacity: 0.85;
+        transform: scale(.85) translateY(-0.5rem) translateX(0.15rem);
+    }
+
+    .form-control-modern {
+        border: 1.5px solid #cbd5e1;
+        border-radius: 12px;
+        padding: 0.75rem 1rem;
+        transition: all 0.2s ease-in-out;
+    }
+
+    .form-control-modern:focus {
+        border-color: #4e73df;
+        background-color: #fff !important;
+        box-shadow: 0 0 0 0.25rem rgba(78, 115, 223, 0.15);
+    }
+
+    /* Card Checkbox Operacional Avançado */
+    .op-card {
+        border: 1.5px solid #e2e8f0;
+        border-radius: 12px;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+        background-color: #fff;
+    }
+
+    .op-card:hover {
+        transform: translateY(-3px);
+        border-color: #cbd5e1;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Estado Ativo do Switch Operacional */
+    .op-check-input:checked + .op-card-body {
+        background: linear-gradient(135deg, rgba(78, 115, 223, 0.04) 0%, rgba(78, 115, 223, 0.01) 100%);
+        border-color: #4e73df;
+    }
+
+    .op-check-input:checked + .op-card-body .op-icon-box {
+        background-color: #4e73df !important;
+        color: #fff !important;
+    }
+
+    .op-icon-box {
+        width: 46px;
+        height: 46px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+        flex-shrink: 0; /* Evita que o ícone amasse em telas menores */
+    }
+
+    .transition-all {
+        transition: all 0.25s ease;
+    }
+    
+    .hover-translate:hover {
+        transform: translateY(-2px);
+    }

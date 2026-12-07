@@ -1,0 +1,75 @@
+/*Media queries*/
+
+
+@media (max-width: 541px) {
+    
+    
+    .tab_menu {
+
+        width: 340px;
+      
+    
+        background-repeat: no-repeat;
+        background-image: url("https://versustech.com.br/public/img/menu.png"); 
+       
+        background-size: contain;
+        background-position: calc(50% 100%);
+
+    
+        font-family: sans-serif;
+        color: dodgerblue;
+    
+        font-size: 12px;
+        font-style: normal;
+
+    }
+
+    
+    .efeito_btn{
+        width:50%; 
+        height:25%;
+        margin-top:10%
+    }
+
+    #botoes_menu{
+        margin-top:10%
+    }
+
+    .celula_tab_menu{
+        width: 50%;
+    }
+    
+    .camposform{
+        margin-top: -10%;
+    }
+}
+
+@media (min-width: 860px) {
+    
+    .tab_menu {
+
+        width: 550px;
+        height: 230px;
+    
+        background-repeat: no-repeat;
+        background-image: url("https://versustech.com.br/public/img/menu.png"); 
+       
+        background-size: contain;
+        background-position: calc(25% 50%);
+    
+        font-family: sans-serif;
+        color: dodgerblue;
+    
+        font-size: 12px;
+        font-style: normal;
+       
+
+    }
+
+    
+    .efeito_btn{
+        width:80%; 
+        height:65% 
+    }
+}
+

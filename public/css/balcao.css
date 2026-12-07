@@ -1,0 +1,14 @@
+.zebraUm{background:#C4DCC4}
+.zebraDois{background:#EBF3EB}
+
+/* Corrige completamente o visual de inputs readonly no Bootstrap */
+input.form-control[readonly],
+.form-control:read-only {
+ 
+  opacity: 1 !important;
+  cursor: default !important;
+  height: calc(2.25rem + 2px) !important; /* força mesma altura dos outros */
+  line-height: 1.5 !important;
+  padding: .375rem .75rem !important;
+}
+

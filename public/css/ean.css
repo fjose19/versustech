@@ -1,0 +1,13 @@
+#camera {
+    width: 100%;
+    min-height: 300px;
+    background-color: #000;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Garante que o vídeo da biblioteca se ajuste */
+#camera video {
+    object-fit: cover !important;
+}
+
