@@ -34,7 +34,7 @@ class Delphi extends CI_Controller
 
     public function getdelphi(){
         echo json_encode([
-            'versao' => '1.0.0.16',
+            'versao' => '2.0.0.0',
             'vsincronizador' => '1.0.0.10'
         ]);
         exit;
